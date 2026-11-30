@@ -1,0 +1,67 @@
+body{
+background-color: #FFFDD0; /* Cream */
+color: #8B4513; /* Saddle Brown Text */
+font-family: Arial, sans serif;
+text-align: center;
+margin: 0;
+padding: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+.center-box{
+background-color: #FFFFF0; /* Ivory White Box */
+width: 90%;
+max-width: 700px;
+margin: 50 auto;
+padding: 40px 30px;
+border-radius: 20px;
+box-shadow: 0 10px 25px rgba(139, 69, 19, 2);
+border: 2px solid #8B4513; 
+}
+h1{
+color: #8B4513; 
+font-size: 38px;
+margin-buttom: 5px;
+}
+h2{
+color: #8B4513; 
+font-size: 22px;
+}
+p{
+color: #8B4513; 
+font-size: 18px;
+line-height: 1.6;
+}
+.btn{
+background-color: #8B4513; 
+color: #FFFDD0;
+padding: 12px 25px;
+border-radius: 25px;
+text-decoration: none;
+font-weight: bold;
+display: inline-block;
+margin-top: 15px;
+}
+.btn:hover{
+background-color: #6b3410;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

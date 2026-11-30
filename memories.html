@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GALLERY CHECK</title>
+<style>
+body{
+background-color: #FFFDD0; /* Cream */
+color: #8B4513; /* Saddle Brown Text */
+font-family: Arial, sans serif;
+text-align: center;
+margin: 0;
+padding: 20px;
+}
+h1{ 
+font-size: 32px;
+margin-bottom: 5px;
+}
+p{ color: #A0522D; }
+.gallery{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 15px;
+max-width: 700px;
+margin: 25px auto;
+}
+.card{
+background-color: white;
+padding: 10px;
+border-radius: 15px;
+border: 3px solid #8B4513; 
+}
+.card img{
+width: 100%;
+height: 180px;
+object-fit: cover;
+border-radius: 10px;
+display: block;
+}
+.card p{
+margin: 8px 0 0 0;
+font-weight: bold;
+}
+.btn{
+background-color: #8B4513; 
+color: white;
+padding: 12px 25px;
+border-radius: 25px;
+text-decoration: none;
+font-weight: bold;
+display: inline-block;
+margin-top: 20px;
+}
+.btn{
+background-color: #D2B48C; 
+color:  #FFFDD0;
+padding: 13px 28px;
+border-radius: 25px;
+text-decoration: none;
+font-weight: bold;
+display: inline-block;
+margin-top: 10px;
+}
+/* On phone - make it 2 columns */
+@media(max-width: 500px){
+.gallery{ grid-template-colums: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+<h1>HOW SHE HAS BEEN GROWING TILL NOW😇 </h1>
+<p>Best Memories, Alhamudillah 🙏 </p>
+<div class="gallery">
+<div class="card"><img src="pic1.jpg"><p>Beautiful Baby👧 </p></div>
+<div class="card"><img src="pic2.jpg"><p>Hajjat😎 </p></div>
+<div class="card"><img src="pic3.jpg"><p>Shy Baby  </p></div>
+<div class="card"><img src="pic4.jpg"><p>Graduate🎓 </p></div>
+<div class="card"><img src="pic5.jpg"><p>Cry Baby😢 </p></div>
+<div class="card"><img src="pic6.jpg"><p>Slayer😂 </p></div>
+<div class="card"><img src="pic7.jpg"><p>Form 4</p></div>
+<div class="card"><img src="pic8.jpg"><p>Form 6 </p></div>
+<div class="card"><img src="pic9.jpg"><p>Freshman😝  </p></div>
+<div class="card"><img src="pic10.jpg"><p>Inshallah🙏 </p></div>
+<div class="card"><img src="pic11.jpg"><p>Slick🤗 </p></div>
+<div class="card"><img src="pic12.jpg"><p>Campussor😉 </p></div>
+</div>
+<a class="btn" href="aboutus.html">Join The Party</a>
+</body>
+</html>
